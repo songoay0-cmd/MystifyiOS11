@@ -1,0 +1,16 @@
+name: Mystify
+options:
+  deploymentTarget: { iOS: "17.0" }
+targets:
+  Mystify:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: it.chillzonemc.mystify
+      TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: Info.plist
+      properties:
+        UILaunchScreen: {}
+        UIBackgroundModes: [audio]
